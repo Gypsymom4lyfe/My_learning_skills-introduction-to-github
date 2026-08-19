@@ -12,6 +12,19 @@ People use GitHub to build some of the most advanced technologies in the world. 
 - **Prerequisites**: None. This exercise is a great introduction for your first day on GitHub.
 - **How long**: This exercise takes less than one hour to complete.
 
+## Curriculum overview
+
+This beginner-friendly GitHub Skills curriculum uses small hands-on tasks to help you get comfortable with the platform and practice core collaboration skills.
+
+| Beginner task | What you'll practice | Skill you build |
+| --- | --- | --- |
+| Create a branch | Working safely away from `main` | Organizing new work |
+| Commit a file | Saving and describing changes | Tracking progress |
+| Open a pull request | Sharing work for review | Collaborating with others |
+| Merge your pull request | Completing and cleaning up your work | Finishing a change confidently |
+
+By the end of the curriculum, you'll have completed a full beginner workflow on GitHub and built a foundation for learning more advanced skills.
+
 In this exercise, you will:
 
 1. Create a branch
